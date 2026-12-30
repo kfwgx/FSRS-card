@@ -62,7 +62,7 @@ flowchart LR
 要在自己的電腦執行，需要 Node.js 20 以上：
 
 ```bash
-git clone https://github.com/raspberrypirogrt/FSRS-card.git
+git clone https://github.com/kfwgx/FSRS-card.git
 cd FSRS-card
 npm install
 npm run dev
